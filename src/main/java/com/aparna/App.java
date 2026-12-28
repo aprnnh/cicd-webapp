@@ -6,7 +6,7 @@ import java.net.InetSocketAddress;
 
 public class App {
     static String message() {
-        return "Hello from Aparna's CI/CD pipeline! Version 2 Version 2";
+        return "Hello from Aparna's CI/CD pipeline! Version 2";
     }
 
     public static void main(String[] args) throws IOException {
